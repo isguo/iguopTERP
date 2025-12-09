@@ -1,0 +1,24 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Sample Page for Deployment on Render</title>
+</head>
+
+<body>
+	<h1>Sample Page for Deployment on Render</h1>
+
+    <ul>
+        <li><strong>Name: </strong>Iris Guo</li>
+        <li><strong>GitHub Location: </strong><a href="https://github.com/isguo/iguopTERP">https://github.com/isguo/iguopTERP</a></li>
+        <li><strong>Render Location: </strong><a href="https://iguopterp.onrender.com/">https://iguopterp.onrender.com/</a></li>
+        <li><strong>Clearing Database Movies: </strong><a href="https://iguopterp.onrender.com/clearCollection">https://iguopterp.onrender.com/clearCollection</a></li>
+        <li><strong>Inserting Movies: </strong><a href="https://iguopterp.onrender.com/insertMovies">https://iguopterp.onrender.com/insertMovies</a></li>
+        <li><strong>List Movies: </strong><a href="https://iguopterp.onrender.com/listMovies">https://iguopterp.onrender.com/listMovies</a></li>
+    </ul>
+	
+</body>
+
+</html>
